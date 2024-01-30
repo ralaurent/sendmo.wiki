@@ -1,7 +1,7 @@
 # MVP's Feature List
 
 ## 1. Transactions
-Logged-in users can create, view, and delete their transactions.
+Logged-in users can create, view, update, and delete their transactions.
 
 ## 2. Payment Methods
 Logged-in users can create, view, edit, and delete credit card info associated with their account.
