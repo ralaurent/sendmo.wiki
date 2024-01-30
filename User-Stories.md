@@ -39,16 +39,16 @@ So that I can easily log out to keep my information secure.
 * As a logged in user, I want to be able to send a transaction.
 
 > * When I'm on the ```/``` page:
-> > * I will be able to send a transaction from my account to another users account.
+> > * I will be able to send a transaction from the logged in account to another users account.
 
 ### Viewing Transactions
 * As a logged in user, I want to be able to view all my transactions.
 
 > * When I'm on the ```/``` page:
-> > * I can view all our personal transaction history, under the History Section.
+> > * I can view the logged in users transaction history, under the History Section.
 
 > * When I'm on the ```/``` page:
-> > * I can view all transactions of people I'm currently following, under the Public section.
+> > * I can view all transactions of people the logged in user is currently following, under the Public section.
 
 ### Updating Transactions
 * As a logged in user, I want to be able to update a transaction. Transactions can only be updated if the transaction is less than 30 seconds old.
@@ -73,7 +73,7 @@ So that I can easily log out to keep my information secure.
 > As a logged in user, I want to be able to view all my payment methods.
 
 > * When I'm on the ```/``` page:
-> > * I can view all payment methods for my account in a dropdown.
+> > * I can view all payment methods for the logged in user in a dropdown.
 
 ### Updating Payment Methods
 * As a logged in user, I want to be able to update payment methods.
