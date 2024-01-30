@@ -50,6 +50,12 @@ So that I can easily log out to keep my information secure.
 > * When I'm on the ```/``` page:
 > > * I can view all transactions of people I'm currently following, under the Public section.
 
+### Updating Transactions
+* As a logged in user, I want to be able to update a transaction. Transactions can only be updated if the transaction is less than 30 seconds old.
+
+> * When I'm on the ```/``` page:
+> > * An update button will temporarily appear on a new transaction for 30 secs, allowing you to update the transaction between parties.
+
 ### Deleting Transactions
 * As a logged in user, I want to be able to delete a transaction. Transactions can only be deleted if the transaction is less than 30 seconds old.
 
