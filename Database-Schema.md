@@ -8,7 +8,7 @@
 | username        | string    | not null, unique          |
 | email           | string    | not null, unique          |
 | card_added           | boolean      | not null          |
-| balance           | integer      | not null          |
+| balance           | integer      | not null, default=0          |
 | hashed_password | varchar   | not null                  |
 
 
@@ -18,8 +18,9 @@
 |--------------|-----------|-------------------------|
 | id           | integer   | not null, primary key   |
 | user_id         | integer    | not null, foreign key     |
-| last_4_digits         | string    | not null                |
-| exp_date         | string    | not null                |
+| last_4_digits         | string    |     allow null            |
+| exp_date         | string    |   allow null             |
+| payment_method_id         | integer    | *If I use Stripe*                |
 | created_at   | datetime  | not null                |
 
 * `user_id` references `users.id` on `users` table
